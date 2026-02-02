@@ -1,0 +1,21 @@
+# XS4-4.0 (first full dataset)
+CRYSTAL
+Type Cuboid
+Dimensions 200 200 200
+PixelsPerMicron 0.5
+AbsCoefCalc Sequence
+UnitCell 79.05 79.05 37.02
+SeqFile seq.fa
+NumMonomers 8
+SolventHeavyConc Na 289 As 25 Cl 498
+
+BEAM
+Type Gaussian
+Flux 7.0e11
+Fwhm 44 11
+Energy 12.00
+Collimation Circular 200 200
+			
+WEDGE 0 360
+AngularResolution 0.2
+ExposureTime 360

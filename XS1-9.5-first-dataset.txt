@@ -1,0 +1,29 @@
+# XS1-9.5 (first full dataset)
+CRYSTAL
+Type Polyhedron
+WireFrameType obj
+ModelFile xs1-9.5.obj
+# Must specify the dimensions, even
+# though those dimensions are ignored.
+# github.com/GarmanGroup/RADDOSE-3D/issues/19
+Dimensions 100 100 100
+PixelsPerMicron 0.5
+AbsCoefCalc Sequence
+UnitCell 78.22 78.22 37.15
+SeqFile seq.fa
+NumMonomers 8
+SolventHeavyConc P 55 Cl 428 Na 573
+
+BEAM
+Type Gaussian
+Flux 4.8e11
+Fwhm 64 19
+Energy 12.66
+Collimation Circular 200 200
+			
+WEDGE 0 45
+AngularResolution 0.5
+ExposureTime 9
+WEDGE 90 135
+AngularResolution 0.5
+ExposureTime 9
