@@ -1,0 +1,21 @@
+# XS4-9.5
+CRYSTAL
+Type Cuboid
+Dimensions 300 300 300
+PixelsPerMicron 0.5
+AbsCoefCalc Sequence
+UnitCell 77.17 77.17 37.57
+SeqFile seq.fa
+NumMonomers 8
+SolventHeavyConc Na 289 As 25 Cl 241
+			
+BEAM
+Type Gaussian
+Flux 7.0e11
+Fwhm 44 11
+Energy 12.00
+Collimation Circular 200 200
+			
+WEDGE 0 360
+AngularResolution 0.2
+ExposureTime 360
